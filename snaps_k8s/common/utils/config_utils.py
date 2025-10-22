@@ -163,7 +163,6 @@ def get_ha_config(k8s_conf):
 
 
 def get_ha_lb_ips(k8s_conf):
-    out = list()
     ha_configs = get_ha_config(k8s_conf)
     if ha_configs:
         for ha_config in ha_configs:
