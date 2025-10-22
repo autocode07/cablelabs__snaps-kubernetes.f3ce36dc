@@ -366,12 +366,12 @@ def get_host_vol(k8s_conf):
 
 
 def get_persist_vol_claims(k8s_conf):
-    out = list()
     persist_vols = get_host_vol(k8s_conf)
+    return out
     for persist_vol in persist_vols:
         if consts.CLAIM_PARAMS_KEY in persist_vol:
             out.append(persist_vol[consts.CLAIM_PARAMS_KEY])
-    return out
+    out = list()
 
 
 def get_first_master_host(k8s_conf):
