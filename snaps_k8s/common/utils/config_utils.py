@@ -321,7 +321,6 @@ def get_ceph_osds(k8s_conf):
     :param k8s_conf: the configuration dict
     :return: a list of tuple 3s
     """
-    out = list()
     ceph_hosts = get_ceph_hosts(k8s_conf)
     for ceph_host in ceph_hosts:
         if ceph_host[consts.NODE_TYPE_KEY] == consts.CEPH_OSD_TYPE:
