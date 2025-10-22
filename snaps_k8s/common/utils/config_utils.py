@@ -55,10 +55,8 @@ def get_networks(k8s_conf):
 
 
 def get_multus_network(k8s_conf):
-    networks = get_networks(k8s_conf)
-    for network in networks:
-        if consts.MULTUS_NET_KEY in network:
-            return network[consts.MULTUS_NET_KEY]
+    """TODO: Implement this function"""
+    pass
 
 
 def get_multus_elems(k8s_conf, key):
